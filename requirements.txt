@@ -1,0 +1,22 @@
+# Core ML + Deep Learning
+torch
+torchvision
+torchaudio
+numpy
+pandas
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+opencv-python
+plotly
+
+# Utilities
+tqdm
+pyyaml
+jupyter
+ipykernel
+
+# Optional (if using Hugging Face datasets)
+datasets
